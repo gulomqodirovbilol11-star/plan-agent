@@ -1,0 +1,16 @@
+{
+  "name": "plan-agent-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ai-task-bot run dev",
+    "build": "npm --prefix ai-task-bot run build",
+    "start": "npm --prefix ai-task-bot run start",
+    "db:generate": "npm --prefix ai-task-bot run db:generate",
+    "db:migrate": "npm --prefix ai-task-bot run db:migrate",
+    "db:studio": "npm --prefix ai-task-bot run db:studio"
+  },
+  "dependencies": {
+    "openai": "^7.32.0"
+  }
+}
